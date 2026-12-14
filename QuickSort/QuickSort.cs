@@ -29,6 +29,8 @@ public static class QuickSort
             while (array[j].CompareTo(pivot) > 0) j--;
             if (i >= j) break;
             Swap(array, i, j);
+            i++;
+            j--;
         }
         while (i <= j);
 
